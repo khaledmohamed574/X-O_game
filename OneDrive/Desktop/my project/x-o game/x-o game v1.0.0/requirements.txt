@@ -1,0 +1,3 @@
+# No external packages required. Tkinter is part of the Python standard library on most platforms.
+# If you add external deps, list them here, e.g.:
+# requests==2.31.0
